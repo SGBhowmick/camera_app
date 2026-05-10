@@ -1,16 +1,20 @@
 # camera_app
 
-A new Flutter project.
+a minimalist, hobby-focused camera application built with Flutter. It is designed for photography enthusiasts who want more control over their mobile captures without the clutter of professional studio software.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+### 🚀 Key Features
 
-A few resources to get you started if this is your first Flutter project:
+* Manual Controls: Custom toggles for ISO, shutter speed, and white balance settings.
+* Visual Presets: A collection of hobbyist filters (Cinematic, Neo-noir, and Pastel) for instant aesthetic grading.
+* Smart Gallery: Integrated media browser to view, organize, and delete captures within the app.
+* Metadata Viewer: Check technical details (EXIF data) of your photos to learn from your shots.
+* Leveling Tool: On-screen grid and horizon leveler to help compose the perfect symmetrical shot.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🛠 Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Framework: Flutter
+* Camera Integration: camera plugin for low-level hardware control.
+* State Management: BLoC (Business Logic Component) for managing real-time camera states and UI overlays.
+* Image Processing: specialized filters using native shaders or custom Dart wrappers.
